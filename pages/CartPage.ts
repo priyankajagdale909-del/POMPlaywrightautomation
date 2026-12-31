@@ -5,8 +5,7 @@ export class CartPage {
 
     constructor(page: Page) {
         this.page = page;
-        this.bagPackItemButton = page.getByRole('button', { name: "View details for Sauce Labs Backpack" });
-
+        this.bagPackItemButton = page.getByText("Sauce Labs Backpack");
     }
 
 }
